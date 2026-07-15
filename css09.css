@@ -1,0 +1,28 @@
+table{
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(58, 8, 8);
+    border-spacing: 2px;
+
+}
+table tr{
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    border-spacing: 2px;
+    
+}
+table tr th{
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    border-spacing: 2px;
+    
+}
+table tr td{
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(116, 24, 24);
+    border-spacing: 2px;
+    
+}
